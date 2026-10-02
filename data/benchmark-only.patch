@@ -1,0 +1,10 @@
+--- a/matrix_vector_product/src/matrix_vector_product.cpp
++++ b/matrix_vector_product/src/matrix_vector_product.cpp
+@@ -320,6 +320,7 @@
+         hpx::execution::par, boost::begin(range), boost::end(range),
+         [&](boost::uint64_t b)
+         {                
++                rand_double rd(low, high);
+                 std::shared_ptr<block_component> A_ptr =
+                     hpx::get_ptr<block_component>(A[b].get_id()).get();
+                                         

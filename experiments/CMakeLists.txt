@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.18)
+project(wiki_measurements LANGUAGES CXX)
+find_package(HPX REQUIRED)
+set(BENCHMARK_SOURCE "" CACHE FILEPATH "Generated, race-corrected vector source")
+if(NOT EXISTS "${BENCHMARK_SOURCE}")
+    message(FATAL_ERROR "Pass -DBENCHMARK_SOURCE=/path/to/generated/source.cpp")
+endif()
+add_hpx_executable(matrix_vector_benchmark ESSENTIAL SOURCES "${BENCHMARK_SOURCE}")

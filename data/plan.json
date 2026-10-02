@@ -1,0 +1,2145 @@
+{
+  "started_utc": "2026-10-02T20:05:58.335661+00:00",
+  "binary_sha256": "4fed3a1eedc4d16f4c960a35bab7a48b1390aad2bae9e72caea0b5995c3a1761",
+  "seed": 20261002,
+  "iterations": 9,
+  "repeats": 3,
+  "order": [
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "weak",
+      "rows": 5888,
+      "columns": 5888,
+      "blocks": 256,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "weak",
+      "rows": 6400,
+      "columns": 6400,
+      "blocks": 320,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 2880,
+      "columns": 2880,
+      "blocks": 64,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "weak",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 4992,
+      "columns": 4992,
+      "blocks": 192,
+      "workers": 6,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 0
+    },
+    {
+      "experiment": "weak",
+      "rows": 6400,
+      "columns": 6400,
+      "blocks": 320,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "weak",
+      "rows": 2880,
+      "columns": 2880,
+      "blocks": 64,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 2880,
+      "columns": 2880,
+      "blocks": 64,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 5888,
+      "columns": 5888,
+      "blocks": 256,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 2048,
+      "columns": 2048,
+      "blocks": 32,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 6400,
+      "columns": 6400,
+      "blocks": 320,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 6,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "weak",
+      "rows": 4992,
+      "columns": 4992,
+      "blocks": 192,
+      "workers": 6,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 2048,
+      "columns": 2048,
+      "blocks": 32,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 5888,
+      "columns": 5888,
+      "blocks": 256,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 8,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 2048,
+      "columns": 2048,
+      "blocks": 32,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 2,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "weak",
+      "rows": 4992,
+      "columns": 4992,
+      "blocks": 192,
+      "workers": 6,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 256,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 1,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2048,
+      "workers": 10,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 4096,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "weak",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 32,
+      "workers": 8,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 64,
+      "workers": 1,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 256,
+      "columns": 256,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 8,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 4,
+      "repeat": 1
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 16,
+      "workers": 8,
+      "repeat": 0
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 1024,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 512,
+      "workers": 4,
+      "repeat": 2
+    },
+    {
+      "experiment": "granularity",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 2,
+      "workers": 1,
+      "repeat": 2
+    },
+    {
+      "experiment": "strong",
+      "rows": 1024,
+      "columns": 1024,
+      "blocks": 128,
+      "workers": 2,
+      "repeat": 0
+    },
+    {
+      "experiment": "strong",
+      "rows": 4096,
+      "columns": 4096,
+      "blocks": 128,
+      "workers": 10,
+      "repeat": 0
+    }
+  ]
+}

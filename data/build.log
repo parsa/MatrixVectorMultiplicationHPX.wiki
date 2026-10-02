@@ -1,0 +1,18 @@
+$ cmake -S /Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/experiments -B /Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=/Users/parsa/Repositories/stellargroup/hpx/cmake-install-release -DBENCHMARK_SOURCE=/Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build/matrix_vector_benchmark.cpp
+-- The CXX compiler identification is AppleClang 21.0.0.21000334
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using system allocator.
+-- Found Threads: TRUE
+-- Found Hwloc: /opt/homebrew/lib/libhwloc.dylib
+-- Configuring done (1.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build
+
+$ cmake --build /Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build --parallel 2
+[ 50%] Building CXX object CMakeFiles/matrix_vector_benchmark.dir/matrix_vector_benchmark.cpp.o
+[100%] Linking CXX executable matrix_vector_benchmark
+[100%] Built target matrix_vector_benchmark

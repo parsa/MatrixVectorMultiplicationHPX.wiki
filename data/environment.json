@@ -1,0 +1,43 @@
+{
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M1 Pro",
+  "hardware": "hw.physicalcpu: 10\nhw.logicalcpu: 10\nhw.memsize: 17179869184\nhw.perflevel0.physicalcpu: 8\nhw.perflevel1.physicalcpu: 2",
+  "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.0.1\nBuildVersion:\t\t26A434",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "cmake": "cmake version 4.4.3\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+  "python": "3.14.8",
+  "repo_commit": "05976401a988bc222416a2407a76d0ea37f1a02c",
+  "source_sha256": "ac7d0640d5ab5dfac230fb14d4d752ee93b5510a299c02fd32ba929b980059ce",
+  "benchmark_source_sha256": "5e367294f17ca7d7227e4c54d2de465fd008b4b8887528b081150c83cb9bf60c",
+  "binary_sha256": "4fed3a1eedc4d16f4c960a35bab7a48b1390aad2bae9e72caea0b5995c3a1761",
+  "hpx_version": "HPX - The C++ Standard Library for Parallelism and Concurrency\n(A general purpose parallel C++ runtime system for distributed applications\nof any scale).\n\nCopyright (c) 2007-2025, The STE||AR Group,\nhttp://stellar-group.org, email:hpx-users@stellar-group.org\n\nDistributed under the Boost Software License, Version 1.0. (See accompanying\nfile LICENSE_1_0.txt or copy at http://www.boost.org/LICENSE_1_0.txt)\n\nVersions:\n  HPX: V2.0.0 (AGAS: V3.0), Git: 0449708b5c\n  Boost: V1.90.0\n  Hwloc: V2.12.0\n\nBuild:\n  Type: release\n  Date: Dec 29 2025 11:09:07\n  Platform: Mac OS\n  Compiler: Clang version 17.0.0 (clang-1700.6.3.2)\n  Standard Library: libc++ version 200100\n  Allocator: system",
+  "hpx_prefix": "/Users/parsa/Repositories/stellargroup/hpx/cmake-install-release",
+  "build_commands": [
+    [
+      "cmake",
+      "-S",
+      "/Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/experiments",
+      "-B",
+      "/Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build",
+      "-DCMAKE_BUILD_TYPE=Release",
+      "-DCMAKE_PREFIX_PATH=/Users/parsa/Repositories/stellargroup/hpx/cmake-install-release",
+      "-DBENCHMARK_SOURCE=/Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build/matrix_vector_benchmark.cpp"
+    ],
+    [
+      "cmake",
+      "--build",
+      "/Users/parsa/Repositories/stellargroup/MatrixVectorMultiplicationHPX/MatrixVectorMultiplicationHPX.wiki/.build",
+      "--parallel",
+      "2"
+    ]
+  ],
+  "affinity": "--hpx:bind=none; OS scheduling; no core-type pinning",
+  "idle_rate": "Unavailable: installed HPX_WITH_THREAD_IDLE_RATES=OFF",
+  "patch": "One block-private RNG inside parallel initialization; no kernel/timing changes",
+  "hpx_relevant_config": [
+    "set(HPX_WITH_CXX_STANDARD 20)",
+    "set(HPX_WITH_DISTRIBUTED_RUNTIME ON)",
+    "set(HPX_WITH_NETWORKING ON)",
+    "set(HPX_WITH_THREAD_IDLE_RATES OFF)"
+  ]
+}
