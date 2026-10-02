@@ -8,9 +8,9 @@ These experiments use the row-major `matrix_vector_product` example on an Apple 
 
 For an N × N matrix A and vector x, each output element is
 
-\[
+$$
 b_i = \sum_{j=0}^{N-1} A_{ij}x_j.
-\]
+$$
 
 The program divides A into K blocks of consecutive rows. Each block computes a separate portion of b, using the same input vector x. With equal-sized blocks, each block contains N/K rows; these experiments choose K to divide N exactly.
 
@@ -63,9 +63,9 @@ For these measurements, increasing p is not a substitute for choosing K. The fas
 
 Keep the matrix size and decomposition fixed, then increase the worker count p. Speedup and efficiency are
 
-\[
+$$
 S(p)=T(1)/T(p), \qquad E(p)=S(p)/p.
-\]
+$$
 
 Here each matrix is divided into **128 blocks**, regardless of worker count. The reference is the same HPX program on one worker, not a separate optimized serial implementation.
 
@@ -85,9 +85,9 @@ For N = 4096, eight workers take 3.36 ms here rather than the 2.42 ms seen in th
 
 For approximately constant arithmetic work per worker, grow the square matrix dimension as
 
-\[
+$$
 N(p) \approx 2048\sqrt{p}.
-\]
+$$
 
 Use 32 blocks per worker and round N so every block has an equal number of rows. This keeps elements per worker within −2.34% to +3.32% of the baseline.
 
@@ -95,9 +95,9 @@ Use 32 blocks per worker and round N so every block has an equal number of rows.
 
 Ideal weak scaling has constant runtime. Its efficiency is
 
-\[
+$$
 E_{\mathrm{weak}}(p)=T(1,N(1))/T(p,N(p)).
-\]
+$$
 
 | Workers | Matrix dimension | Median iteration | Weak efficiency |
 |---:|---:|---:|---:|
